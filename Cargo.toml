@@ -1,0 +1,16 @@
+[package]
+name = "spikex"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+authors = ["yilong <1532139562@qq.com>"]
+description = "Ultimate zero-copy library for inter-process shared memory"
+repository = "https://github.com/HapiHaha/spikex"
+homepage = "https://github.com/HapiHaha/spikex"
+documentation = "https://docs.rs/spikex"
+readme = "README.md"
+license = "AGPL-3.0-only"
+keywords = ["ipc", "shared-memory", "zero-copy", "shmem", "mmap"]
+categories = ["concurrency", "memory-management", "os"]
+
+[dependencies]
